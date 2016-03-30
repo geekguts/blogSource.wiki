@@ -7,6 +7,6 @@ After git clone, please use:
 
 To deploy blog,just
 
-1. cd to repo,npm install
+1.cd to repo,npm install
 
-2. hexo deploy
+2.hexo generate -> hexo deploy
