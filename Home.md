@@ -1,3 +1,5 @@
-After git clone, please use:
-git submodule init
-git submodule update
+After git clone, please use: 
+
+1.git submodule init
+
+2.git submodule update
